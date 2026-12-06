@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/APImoniter.Core/APImoniter.Core.csproj" />
+  <Project Path="src/APImoniter.Desktop/APImoniter.Desktop.csproj" />
+  <Project Path="tests/APImoniter.Core.Tests/APImoniter.Core.Tests.csproj" />
+</Solution>

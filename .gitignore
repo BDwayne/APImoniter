@@ -1,0 +1,17 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+[Tt]est[Rr]esults/
+*.trx
+*.coverage
+*.coveragexml
+[Aa]rtifacts/
+[Pp]ublish/
+*.nupkg
+*.snupkg
